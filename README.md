@@ -28,4 +28,4 @@ Whether you are a music producer, a competitive gamer, or simply looking to achi
 Ready to fix your system latency and get rid of audio crackles? 
 
 Head over to the [Releases](../../releases) page to download the latest version of LatencyMon-DPC-Latency-Fixer.
-                                  
+                                   
